@@ -33,6 +33,6 @@
 
 ###
 
-
+<img data-importer="snake" src="https://raw.githubusercontent.com/FabioAlberts/FabioAlberts/snake-output/snake.svg" alt="Snake animation" />
 
 ###
